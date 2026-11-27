@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["ZG4C35SMLG.com.deansimon.shemtov"],
+        "components": [{ "/": "/shem-tov-site/pair.html", "comment": "Partner invite links" }]
+      }
+    ]
+  }
+}
